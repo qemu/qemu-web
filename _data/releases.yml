@@ -2,8 +2,8 @@
   patch: 0-rc2
   date: "Nov 26th 2026"
 - branch: "11.1"
-  patch: 3
-  date: "Oct 28th 2026"
+  patch: 4
+  date: "Nov 28th 2026"
 - branch: "11.0"
   patch: 5
   date: "Sep 28th 2026"
