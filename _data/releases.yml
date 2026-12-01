@@ -7,12 +7,6 @@
 - branch: "11.0"
   patch: 5
   date: "Sep 28th 2026"
-- branch: "10.2"
-  patch: 4
-  date: "Jun 26th 2026"
-- branch: "10.1"
-  patch: 5
-  date: "Mar 17th 2026"
 - branch: "10.0"
   patch: 16
   date: "Nov 28th 2026"
