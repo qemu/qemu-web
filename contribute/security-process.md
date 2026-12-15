@@ -31,6 +31,12 @@ Some important notes when disclosing potential security issues:
   boundary. Consult the [security guide](https://www.qemu.org/docs/master/system/security.html)
   for details on how QEMU classifies features.
 
+* The reporter should determine if a system emulation flaw is affecting
+  code which provides a security boundary, by attempting to run the
+  reproducer with the  ``--compat insecure-input=reject`` command line.
+  If the configuration is rejected, it will generally be treated as a
+  regular bug instead of a security flaw.
+
 * If an issue affects a feature within the QEMU security boundary,
   but the reporter is unsure of the security implications, err on
   the side of caution and mark it as "*confidential*" initially.
@@ -66,6 +72,13 @@ https://www.qemu.org/docs/master/system/security.html#virtualization-use-case),
 will be handled under a lightweight security triage process which
 emphasizes getting a fix merged to the latest development branch
 as quickly as possible.
+
+These distinct triage scenarios are validated by running the system
+emulator with ``--compat insecure-input=reject``. If the configuration
+for the bug reproducer is rejected, the disclosure will usually be
+ineligible for handling as a seecurity issue. Exceptions may apply if
+the original reproducer can be reformulated into a configuration that
+is no longer rejected.
 
 In all cases reporters are encouraged to develop and propose patches
 for issues themselves at time of disclosure, to speed resolution.
