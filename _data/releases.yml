@@ -1,6 +1,6 @@
 - branch: "11.2"
-  patch: 0-rc4
-  date: "Dec 10th 2026"
+  patch: 0
+  date: "Dec 16th 2026"
 - branch: "11.1"
   patch: 4
   date: "Nov 28th 2026"
